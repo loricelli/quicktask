@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- IDE (VS Code / PyCharm) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- PyInstaller (Output della compilazione) ---
+# Escludiamo le cartelle dove vengono creati l'EXE e i file temporanei
+build/
+dist/
+*.spec
+
+# --- Database e Configurazioni Locali ---
+# Se vuoi che ogni installazione parta da zero, escludi i JSON dei task
+# Se invece vuoi versionare i task di test, commenta queste righe con #
+tasks_data.json
+config.json
+*.db
+*.log
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
